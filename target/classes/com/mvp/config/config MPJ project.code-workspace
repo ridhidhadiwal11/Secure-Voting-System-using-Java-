@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../controller"
+		},
+		{
+			"path": "../model"
+		},
+		{
+			"path": "../repo"
+		},
+		{
+			"path": "../service"
+		}
+	]
+}
